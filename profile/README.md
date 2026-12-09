@@ -14,6 +14,10 @@ LORE2BIT is an independent game development studio exploring the intersection of
 
 We believe every world begins with a story — and every story deserves to be experienced.
 
+## Made for the love of games
+
+All our games are created as non-commercial passion projects, purely for fun and the joy of making games. They will always be free to play, with no profit-driven goals.
+
 ## Our DNA
 
 | | |
