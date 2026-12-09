@@ -3,7 +3,6 @@
 # LORE2BIT
 
 **I N D E P E N D E N T  G A M E S**
-**NON PROFITABLE GAMES - JUST 4 FUN*
 
 *Born from lore. Built in bits.*
 
