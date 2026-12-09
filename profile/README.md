@@ -1,29 +1,35 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/LORE2BIT/.github/main/profile/Lore2Bit_%20Lendas%20em%20Bits-2.png" alt="LORE2BIT" width="100%">
+  <img src="./Lore2Bit_%20Lendas%20em%20Bits-2.png" alt="LORE2BIT" width="100%">
+  
+  **Every bit tells a story.**
+
+  Independent game development · Story-driven worlds
 </div>
+
 ---
 
-## About us
+## From lore to bit.
 
-LORE2BIT is an independent game development studio
-exploring the intersection of storytelling,
-imagination and technology.
+LORE2BIT is an independent game development studio exploring the intersection of storytelling, imagination and technology.
 
-We believe every world begins with a story,
-and every story deserves to be experienced.
+We believe every world begins with a story — and every story deserves to be experienced.
 
 ## Our DNA
 
-- **Storytelling** — Worlds with meaning.
-- **Exploration** — Beyond the known.
-- **Gameplay** — Experiences worth playing.
-- **Craftsmanship** — Built one bit at a time.
+| | |
+| :--- | :--- |
+| **Storytelling** | Worlds with meaning. |
+| **Exploration** | Beyond the known. |
+| **Gameplay** | Experiences worth playing. |
+| **Craftsmanship** | Built one bit at a time. |
 
 ## Our worlds
 
 ### Chapter I
 
-Currently in development.
+*Currently in development.*
+
+Our first adventure is taking shape. More to come.
 
 ---
 
@@ -31,6 +37,6 @@ Currently in development.
 
 **LORE2BIT © 2026**
 
-*Every bit tells a story.*
+*From imagination to interactive worlds.*
 
 </div>
